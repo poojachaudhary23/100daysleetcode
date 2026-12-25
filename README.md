@@ -324,4 +324,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/poojachaudhary23/100daysleetcode/tree/master/0459-repeated-substring-pattern) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/poojachaudhary23/100daysleetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
