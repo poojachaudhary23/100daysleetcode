@@ -331,4 +331,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/poojachaudhary23/100daysleetcode/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/poojachaudhary23/100daysleetcode/tree/master/0177-nth-highest-salary) |
 | [1251-average-selling-price](https://github.com/poojachaudhary23/100daysleetcode/tree/master/1251-average-selling-price) |
+| [1873-calculate-special-bonus](https://github.com/poojachaudhary23/100daysleetcode/tree/master/1873-calculate-special-bonus) |
 <!---LeetCode Topics End-->
