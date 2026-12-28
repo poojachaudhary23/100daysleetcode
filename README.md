@@ -333,4 +333,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1251-average-selling-price](https://github.com/poojachaudhary23/100daysleetcode/tree/master/1251-average-selling-price) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/poojachaudhary23/100daysleetcode/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1873-calculate-special-bonus](https://github.com/poojachaudhary23/100daysleetcode/tree/master/1873-calculate-special-bonus) |
+| [1890-the-latest-login-in-2020](https://github.com/poojachaudhary23/100daysleetcode/tree/master/1890-the-latest-login-in-2020) |
 <!---LeetCode Topics End-->
