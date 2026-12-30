@@ -330,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/poojachaudhary23/100daysleetcode/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/poojachaudhary23/100daysleetcode/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/poojachaudhary23/100daysleetcode/tree/master/0177-nth-highest-salary) |
+| [0619-biggest-single-number](https://github.com/poojachaudhary23/100daysleetcode/tree/master/0619-biggest-single-number) |
 | [1068-product-sales-analysis-i](https://github.com/poojachaudhary23/100daysleetcode/tree/master/1068-product-sales-analysis-i) |
 | [1251-average-selling-price](https://github.com/poojachaudhary23/100daysleetcode/tree/master/1251-average-selling-price) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/poojachaudhary23/100daysleetcode/tree/master/1741-find-total-time-spent-by-each-employee) |
